@@ -1,0 +1,109 @@
+[gd_scene load_steps=12 format=3 uid="uid://bemopfd310mqf"]
+
+[ext_resource type="Texture2D" uid="uid://bj1k454yvnulb" path="res://assets/Brown Cave/BG.png" id="1_v5q4c"]
+[ext_resource type="Texture2D" uid="uid://c0onigsu1tpl8" path="res://assets/Brown Cave/0.png" id="2_pyutt"]
+[ext_resource type="Texture2D" uid="uid://d2dfc7ct76cav" path="res://assets/Brown Cave/1.png" id="3_vbtyr"]
+[ext_resource type="Texture2D" uid="uid://bqiecq3c0axgs" path="res://assets/Brown Cave/2.png" id="4_trhs2"]
+[ext_resource type="Texture2D" uid="uid://dwlhotm6rnih7" path="res://assets/Brown Cave/3.png" id="5_cr52k"]
+[ext_resource type="Texture2D" uid="uid://cepu0anathld1" path="res://assets/Brown Cave/4.png" id="6_gkmwf"]
+[ext_resource type="Texture2D" uid="uid://bro28rhlmyqs8" path="res://assets/Brown Cave/5.png" id="7_p746t"]
+[ext_resource type="Texture2D" uid="uid://bt5jjadr3tgwb" path="res://assets/Brown Cave/6fx.png" id="8_kp6lb"]
+[ext_resource type="Texture2D" uid="uid://rpav06xj3evm" path="res://assets/Brown Cave/7.png" id="9_70rqb"]
+[ext_resource type="Texture2D" uid="uid://cmxl7w1t6wdk2" path="res://assets/Brown Cave/8fx.png" id="10_ru3af"]
+[ext_resource type="Texture2D" uid="uid://jqg1cfoudfx3" path="res://assets/Brown Cave/9.png" id="11_1hmqh"]
+
+[node name="DarkCave" type="Parallax2D"]
+
+[node name="BG" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="BG"]
+modulate = Color(0.12374217, 0.0321197, 0.0311397, 1)
+texture = ExtResource("1_v5q4c")
+
+[node name="Layer0" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer0"]
+texture = ExtResource("2_pyutt")
+
+[node name="Layer1" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer1"]
+texture = ExtResource("3_vbtyr")
+
+[node name="Layer2" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer2"]
+texture = ExtResource("4_trhs2")
+
+[node name="Layer3" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer3"]
+modulate = Color(0.42346263, 0.1795477, 0.17624399, 1)
+texture = ExtResource("5_cr52k")
+
+[node name="Layer4" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.3, 0.3)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer4"]
+modulate = Color(0.50948167, 0.223905, 0.2197257, 1)
+texture = ExtResource("6_gkmwf")
+
+[node name="Layer5" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer5"]
+modulate = Color(0.9549882, 0.80179256, 0.79068154, 1)
+texture = ExtResource("7_p746t")
+
+[node name="Layer6" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer6"]
+texture = ExtResource("8_kp6lb")
+
+[node name="Layer7" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer7"]
+modulate = Color(0.8559427, 0.50546217, 0.48661798, 1)
+texture = ExtResource("9_70rqb")
+
+[node name="Layer8" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer8"]
+texture = ExtResource("10_ru3af")
+
+[node name="Layer9" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer9"]
+modulate = Color(0.49759907, 0.09791397, 0.15277392, 1)
+texture = ExtResource("11_1hmqh")

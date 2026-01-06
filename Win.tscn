@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://btyrgtigqiejn"]
+
+[ext_resource type="Script" uid="uid://b51m5vn6oohu" path="res://Credits.gd" id="1_8sw8u"]
+[ext_resource type="Texture2D" uid="uid://ctk4takkup060" path="res://assets/Credits scene/bg_02_h.png" id="2_co8qc"]
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_8sw8u")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(574.75, 327)
+scale = Vector2(0.8645911, 0.8666667)
+texture = ExtResource("2_co8qc")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 308.0
+offset_right = 585.0
+offset_bottom = 357.0
+scale = Vector2(2, 2)
+text = "PARABÉNS! VOCÊ VENCEU O JOGO!"
+
+[node name="voltar" type="Button" parent="."]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 608.0
+offset_right = 626.0
+offset_bottom = 639.0
+text = "VOLTAR"
+
+[connection signal="pressed" from="voltar" to="." method="_on_voltar_pressed"]

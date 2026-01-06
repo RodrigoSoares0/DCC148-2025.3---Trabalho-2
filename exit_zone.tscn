@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dr5qepbu70rhr"]
+
+[ext_resource type="Script" uid="uid://cnj11ileje6ss" path="res://ExitZone.gd" id="1_78ba0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ndv1f"]
+size = Vector2(1168, 26)
+
+[node name="ExitZone" type="Area2D"]
+script = ExtResource("1_78ba0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(574, 3)
+shape = SubResource("RectangleShape2D_ndv1f")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

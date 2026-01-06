@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cgjo07awelmtu"]
+
+[ext_resource type="Script" uid="uid://djkvig22o7pkf" path="res://RisingWater.gd" id="1_21oin"]
+[ext_resource type="Texture2D" uid="uid://dumshkte0hb6l" path="res://assets/texturas/texturelabsorg-textures-water_148.jpg" id="2_5yxxw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kguj8"]
+size = Vector2(1919, 1233)
+
+[node name="RisingWater" type="Area2D"]
+script = ExtResource("1_21oin")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_5yxxw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.5, -4.5)
+shape = SubResource("RectangleShape2D_kguj8")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

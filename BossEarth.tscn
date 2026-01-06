@@ -1,0 +1,153 @@
+[gd_scene load_steps=22 format=3 uid="uid://ncipo0srxejc"]
+
+[ext_resource type="Script" uid="uid://cxm0bjaymp1ip" path="res://BossEarth.gd" id="1_b23ti"]
+[ext_resource type="Texture2D" uid="uid://dhnaooef7425g" path="res://assets/golem/golem-atk.png" id="2_arlwq"]
+[ext_resource type="Texture2D" uid="uid://bksfhtmk5p5f4" path="res://assets/golem/golem-walk.png" id="3_4ayrn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b23ti"]
+size = Vector2(20, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rlc7m"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(0, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yfq2o"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(64, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_weicv"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(128, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_voc4u"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(192, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrscf"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(256, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tf728"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(320, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h41pc"]
+atlas = ExtResource("2_arlwq")
+region = Rect2(384, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dtohg"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(0, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yog32"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(64, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uu65y"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(128, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2teu"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(192, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wgd2y"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(256, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l3hrt"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(320, 192, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w2ih"]
+atlas = ExtResource("3_4ayrn")
+region = Rect2(384, 192, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bbhqk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rlc7m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yfq2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_weicv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_voc4u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrscf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tf728")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h41pc")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dtohg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yog32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uu65y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2teu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wgd2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l3hrt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3w2ih")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7bw7o"]
+size = Vector2(27, 32)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s0rc0"]
+radius = 11.0
+height = 24.0
+
+[node name="BossEarth" type="CharacterBody2D"]
+script = ExtResource("1_b23ti")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-10, 8)
+shape = SubResource("RectangleShape2D_b23ti")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_bbhqk")
+animation = &"walk"
+frame_progress = 0.8755399
+
+[node name="BodyArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea"]
+position = Vector2(-9.5, 13)
+shape = SubResource("RectangleShape2D_7bw7o")
+
+[node name="HeadArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeadArea"]
+position = Vector2(-9, -15)
+shape = SubResource("CapsuleShape2D_s0rc0")
+
+[connection signal="body_entered" from="BodyArea" to="." method="_on_body_area_body_entered"]
+[connection signal="body_entered" from="HeadArea" to="." method="_on_head_area_body_entered"]

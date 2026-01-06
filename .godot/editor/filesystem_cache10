@@ -1,0 +1,244 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1767663137
+area_2d.tscn::PackedScene::4419185535949027059::1767655732::0::1::::<><><>0<>0<><>::
+BlueSky.tscn::PackedScene::691887350729472500::1767633076::0::1::::<><><>0<>0<><>::uid://lt1kbqgv4ngt::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/1.png<>uid://crshlql6e2wle::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/2.png<>uid://dviy1ojpsx4lb::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/4.png
+BossEarth.gd::GDScript::6413477488539988159::1767660408::0::1::::<>CharacterBody2D<><>0<>0<><>::
+BossEarth.tscn::PackedScene::917097020441722380::1766944328::0::1::::<><><>0<>0<><>::uid://cxm0bjaymp1ip::::res://BossEarth.gd<>uid://dhnaooef7425g::::res://assets/golem/golem-atk.png<>uid://bksfhtmk5p5f4::::res://assets/golem/golem-walk.png
+Credits.gd::GDScript::133721856372663162::1767662075::0::1::::<>Control<><>0<>0<><>::
+Credits.tscn::PackedScene::7314957932421407259::1767661801::0::1::::<><><>0<>0<><>::uid://b51m5vn6oohu::::res://Credits.gd<>uid://ctk4takkup060::::res://assets/Credits scene/bg_02_h.png
+DarkCave.tscn::PackedScene::2692825684660349437::1767636682::0::1::::<><><>0<>0<><>::uid://bj1k454yvnulb::::res://assets/Brown Cave/BG.png<>uid://c0onigsu1tpl8::::res://assets/Brown Cave/0.png<>uid://d2dfc7ct76cav::::res://assets/Brown Cave/1.png<>uid://bqiecq3c0axgs::::res://assets/Brown Cave/2.png<>uid://dwlhotm6rnih7::::res://assets/Brown Cave/3.png<>uid://cepu0anathld1::::res://assets/Brown Cave/4.png<>uid://bro28rhlmyqs8::::res://assets/Brown Cave/5.png<>uid://bt5jjadr3tgwb::::res://assets/Brown Cave/6fx.png<>uid://rpav06xj3evm::::res://assets/Brown Cave/7.png<>uid://cmxl7w1t6wdk2::::res://assets/Brown Cave/8fx.png<>uid://jqg1cfoudfx3::::res://assets/Brown Cave/9.png
+DeathZone.gd::GDScript::3417349614296096122::1767660477::0::1::::<>Area2D<><>0<>0<><>::
+DeathZone.tscn::PackedScene::2164279921182538668::1766925502::0::1::::<><><>0<>0<><>::uid://boxnipxpf0ml3::::res://DeathZone.gd
+Enemy_base.tscn::PackedScene::7637256532195661505::1767661275::0::1::::<><><>0<>0<><>::
+ExitZone.gd::GDScript::5705501244294228578::1767660777::0::1::::<>Area2D<><>0<>0<><>::
+exit_zone.tscn::PackedScene::8415383130955060299::1766925502::0::1::::<><><>0<>0<><>::uid://cnj11ileje6ss::::res://ExitZone.gd
+Fireball.gd::GDScript::4200475349747533954::1767660801::0::1::::<>Area2D<><>0<>0<><>::
+Fireball.tscn::PackedScene::2136104823571635549::1767029705::0::1::::<><><>0<>0<><>::uid://b030hk5w2eb4u::::res://Fireball.gd<>uid://cqktoicpo6g1m::::res://assets/spell animations/fireball.png
+FireChaser.gd::GDScript::3083525010144139814::1767660848::0::1::::<>Area2D<><>0<>0<><>::
+FireChaser.tscn::PackedScene::3928351775664473796::1767637638::0::1::::<><><>0<>0<><>::uid://bj6xhauxavcpy::::res://FireChaser.gd<>uid://5o0lmrrftdw4::::res://Fireball.tscn<>uid://c2h01736y457l::::res://assets/dragon/reddragonfly.png
+FloodingCave.tscn::PackedScene::4140279212091827710::1767635440::0::1::::<><><>0<>0<><>::uid://dsphyy7486qxk::::res://assets/Parallax Cave/1.png<>uid://bky4i3rl7a245::::res://assets/Parallax Cave/2.png<>uid://dxwn2ebatl8vc::::res://assets/Parallax Cave/3fx.png<>uid://0edyn6xvlny6::::res://assets/Parallax Cave/4.png<>uid://cw58xwam8m6yp::::res://assets/Parallax Cave/5.png<>uid://c4r0aqsgbd7w1::::res://assets/Parallax Cave/6fx.png<>uid://doysv2fjxlsdi::::res://assets/Parallax Cave/7.png<>uid://c25k3650nsaov::::res://assets/Parallax Cave/8fx.png<>uid://sjwdrna8s5rw::::res://assets/Parallax Cave/9.png
+GameManager.gd::GDScript::2717455231580512600::1767660240::0::1::::<>Node<><>0<>0<><>::
+Hud.gd::GDScript::5369408660081875494::1767659022::0::1::::<>CanvasLayer<><>0<>0<><>::
+Hud.tscn::PackedScene::2394032919503402597::1766597463::0::1::::<><><>0<>0<><>::uid://ciq8m13ij4ynu::::res://Hud.gd
+icon.svg::CompressedTexture2D::2364613521870909217::1766504604::1766504612::1::::<><><>0<>0<>f9ab922a0410e859f60ae494f1c39834<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+IntroSky.tscn::PackedScene::8669705799779015714::1767658039::0::1::::<><><>0<>0<><>::uid://c68nobicbxuql::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 7/1.png<>uid://c37ww7dw4vbb2::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 7/2.png<>uid://dm8ubqroueuna::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 7/3.png<>uid://c4r3cr6wiaybr::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 7/4.png
+Level_1.tscn::PackedScene::6587937169749410550::1767662743::0::1::::<><><>0<>0<><>::uid://ctayjhaxb38k8::::res://Player.tscn<>uid://by8t18snwufva::::res://FloodingCave.tscn<>uid://badxmwrjcq6kv::::res://Hud.tscn<>uid://cgjo07awelmtu::::res://RisingWater.tscn<>uid://dkhwxt30tt7nl::::res://assets/texturas/floortileset.png<>uid://dr5qepbu70rhr::::res://exit_zone.tscn
+Level_2.tscn::PackedScene::3400361712385391863::1767662704::0::1::::<><><>0<>0<><>::uid://badxmwrjcq6kv::::res://Hud.tscn<>uid://j4fjv233udce::::res://BlueSky.tscn<>uid://ctayjhaxb38k8::::res://Player.tscn<>uid://dkhwxt30tt7nl::::res://assets/texturas/floortileset.png<>uid://53nmypq1wvno::::res://DeathZone.tscn<>uid://1d7ligdb1kap::::res://WindController.gd<>uid://dr5qepbu70rhr::::res://exit_zone.tscn
+Level_3.tscn::PackedScene::8125890013319300637::1767662697::0::1::::<><><>0<>0<><>::uid://c8tq4hc0fdox::::res://StoneSpawner.gd<>uid://bemopfd310mqf::::res://DarkCave.tscn<>uid://c112pjna5kuam::::res://RollingStone.tscn<>uid://dkhwxt30tt7nl::::res://assets/texturas/floortileset.png<>uid://ctayjhaxb38k8::::res://Player.tscn<>uid://badxmwrjcq6kv::::res://Hud.tscn<>uid://ncipo0srxejc::::res://BossEarth.tscn<>uid://cs6hmvik4x5wi::::res://assets/stone-ball-rounded-stone-texture-with-moss-NrHPk9MT-removebg-preview.png<>uid://dr5qepbu70rhr::::res://exit_zone.tscn<>uid://53nmypq1wvno::::res://DeathZone.tscn
+Level_4.tscn::PackedScene::3305617317012804993::1767662701::0::1::::<><><>0<>0<><>::uid://ce74vm27o8jg0::::res://NightSky.tscn<>uid://dkhwxt30tt7nl::::res://assets/texturas/floortileset.png<>uid://badxmwrjcq6kv::::res://Hud.tscn<>uid://bv76m6b5gkyjc::::res://FireChaser.tscn<>uid://ctayjhaxb38k8::::res://Player.tscn<>uid://dr5qepbu70rhr::::res://exit_zone.tscn<>uid://53nmypq1wvno::::res://DeathZone.tscn
+links.txt::TextFile::-1::1767025985::0::1::::<><><>0<>0<><>::
+MainMenu.gd::GDScript::8939573821801970195::1767658373::0::1::::<>Control<><>0<>0<><>::
+MainMenu.tscn::PackedScene::7572590938732532471::1767658517::0::1::::<><><>0<>0<><>::uid://d0mnqe234qc80::::res://MainMenu.gd<>uid://dvrw111fak76u::::res://IntroSky.tscn<>uid://dkhwxt30tt7nl::::res://assets/texturas/floortileset.png
+NightSky.tscn::PackedScene::5121455797994345649::1767637333::0::1::::<><><>0<>0<><>::uid://dgfbt3hosuei::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 4/1.png<>uid://1wykooabmmau::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 4/2.png<>uid://dt7vlff626fpi::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 4/3.png<>uid://1dsjtcww1ap1::::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 4/4.png
+Player.gd::GDScript::892003711223245304::1767661048::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::6107903045191297737::1766925502::0::1::::<><><>0<>0<><>::uid://mydf2pe2665y::::res://Player.gd<>uid://sutjn0rajktb::::res://assets/alien armor/armor__0000_idle_1.png<>uid://cyiyf6kbacabu::::res://assets/alien armor/armor__0001_idle_2.png<>uid://b78p7aawsrchx::::res://assets/alien armor/armor__0002_idle_3.png<>uid://bbwa5nb35dj3w::::res://assets/alien armor/armor__0027_jump_1.png<>uid://brhsw3eurgqoc::::res://assets/alien armor/armor__0028_jump_2.png<>uid://dpklfag7trwy::::res://assets/alien armor/armor__0028_jump_3.png<>uid://ssypmno8r042::::res://assets/alien armor/armor__0030_jump_4.png<>uid://f6qsjk4vx5u2::::res://assets/alien armor/armor__0012_run_1.png<>uid://whg0l16t4pue::::res://assets/alien armor/armor__0013_run_2.png<>uid://x5dr6tkv8v2d::::res://assets/alien armor/armor__0014_run_3.png<>uid://uyyhwe2r8h1m::::res://assets/alien armor/armor__0015_run_4.png<>uid://bmfe6dlpsnx1l::::res://assets/alien armor/armor__0016_run_5.png<>uid://bxbg3f04cnfa2::::res://assets/alien armor/armor__0017_run_6.png
+RisingWater.gd::GDScript::7812895122658087957::1767661073::0::1::::<>Area2D<><>0<>0<><>::
+RisingWater.tscn::PackedScene::5213450193499863458::1766925502::0::1::::<><><>0<>0<><>::uid://djkvig22o7pkf::::res://RisingWater.gd<>uid://dumshkte0hb6l::::res://assets/texturas/texturelabsorg-textures-water_148.jpg
+RollingStone.tscn::PackedScene::6653091762126981196::1767655728::0::1::::<><><>0<>0<><>::uid://dfvqihalgawei::::res://Rolling_Stone.gd<>uid://cs6hmvik4x5wi::::res://assets/stone-ball-rounded-stone-texture-with-moss-NrHPk9MT-removebg-preview.png
+Rolling_Stone.gd::GDScript::7554544328511507240::1767661097::0::1::::<>RigidBody2D<><>0<>0<><>::
+StoneSpawner.gd::GDScript::209685882840343351::1767661152::0::1::::<>Node2D<><>0<>0<><>::
+Win.tscn::PackedScene::3770597693150011599::1767662085::0::1::::<><><>0<>0<><>::uid://b51m5vn6oohu::::res://Credits.gd<>uid://ctk4takkup060::::res://assets/Credits scene/bg_02_h.png
+WindController.gd::GDScript::1833066084946805751::1767661275::0::1::::<>Node<><>0<>0<><>::
+::res://assets/::1767662788
+stone-ball-rounded-stone-texture-with-moss-NrHPk9MT-removebg-preview.png::CompressedTexture2D::6100683827565697844::1766931161::1766931167::1::::<><><>0<>0<>fe31e692c0b0d72cbaddeef365680bc1<>res://.godot/imported/stone-ball-rounded-stone-texture-with-moss-NrHPk9MT-removebg-preview.png-f9b30fd6464d613d1ae2cbb222c26fbf.ctex::
+::res://assets/alien armor/::1766604266
+armor__0000_idle_1.png::CompressedTexture2D::1305857157769915735::1473651801::1766604266::1::::<><><>0<>0<>262b4f21961be1ac968f4c4730e47e10<>res://.godot/imported/armor__0000_idle_1.png-ff9e4b0cc7c1594c949f96d06ed8056c.ctex::
+armor__0001_idle_2.png::CompressedTexture2D::6475356417244789862::1473651810::1766604266::1::::<><><>0<>0<>9ee113b93df113eec08a87e041743e73<>res://.godot/imported/armor__0001_idle_2.png-402eea946fdea7f919018aaacb9eeaf1.ctex::
+armor__0002_idle_3.png::CompressedTexture2D::4701556047314867701::1473651819::1766604266::1::::<><><>0<>0<>31b6db2079309aea296e1564b811e366<>res://.godot/imported/armor__0002_idle_3.png-dd2f454379cbf0e13c7ddb069076108e.ctex::
+armor__0003_turn_1.png::CompressedTexture2D::2483205151944865298::1473651828::1766604266::1::::<><><>0<>0<>5fa148db5c9527c4077e5735cee7caf0<>res://.godot/imported/armor__0003_turn_1.png-43f2039a44059a0120f257e8db625011.ctex::
+armor__0004_turn_2.png::CompressedTexture2D::5251918020767015799::1473651837::1766604266::1::::<><><>0<>0<>1e9473a5d4056bc36a66f72e275bea2d<>res://.godot/imported/armor__0004_turn_2.png-fb22d803d195b4b08a22ba200fb3c87f.ctex::
+armor__0005_turn_3.png::CompressedTexture2D::2553740281862969349::1473651853::1766604266::1::::<><><>0<>0<>51fa0ebaf55079d92303283336fd6c26<>res://.godot/imported/armor__0005_turn_3.png-efa4fbc6cdb3dac1729086cbcf2d8e89.ctex::
+armor__0006_walk_1.png::CompressedTexture2D::3587437118119055544::1473651863::1766604266::1::::<><><>0<>0<>05d222f1499e0a88d6abae7d82dd1f02<>res://.godot/imported/armor__0006_walk_1.png-e1e22930254a8e3c4e8ec4f2c521a423.ctex::
+armor__0007_walk_2.png::CompressedTexture2D::4564886704517856659::1473651873::1766604266::1::::<><><>0<>0<>aa1c744bf7713c6482bd7cc6f3ac5d55<>res://.godot/imported/armor__0007_walk_2.png-49b5c7a984f1c9f7b1e73569baeb94be.ctex::
+armor__0008_walk_3.png::CompressedTexture2D::3544694860332100210::1473651882::1766604266::1::::<><><>0<>0<>8defd59a94363052d02b473e0f0a28a0<>res://.godot/imported/armor__0008_walk_3.png-8518e68e9f424280c630ed1afbbabf9d.ctex::
+armor__0009_walk_4.png::CompressedTexture2D::3538907194948880372::1473651892::1766604266::1::::<><><>0<>0<>bdd3c21b2f17d08e7688fabf3a3d5608<>res://.godot/imported/armor__0009_walk_4.png-5c743d38d9fd2ac8e9a0181c97ee5805.ctex::
+armor__0010_walk_5.png::CompressedTexture2D::7335564354740780037::1473651901::1766604266::1::::<><><>0<>0<>363320fceaab49eafbe0e8951f788577<>res://.godot/imported/armor__0010_walk_5.png-ae15dd73578a252cb4ae85111147501f.ctex::
+armor__0011_walk_6.png::CompressedTexture2D::6626898327679834672::1473651911::1766604266::1::::<><><>0<>0<>2ba7e705b9da23f163f50d9729294532<>res://.godot/imported/armor__0011_walk_6.png-ee86ca74e032d712047c1a8690e55a64.ctex::
+armor__0012_run_1.png::CompressedTexture2D::415944034245391715::1473651921::1766604266::1::::<><><>0<>0<>ac242fae046c9819903bddeec560f2db<>res://.godot/imported/armor__0012_run_1.png-94a77c669d2067d65f3ca50de1e82916.ctex::
+armor__0013_run_2.png::CompressedTexture2D::1559014770476164832::1473651931::1766604266::1::::<><><>0<>0<>b7fc6993629d4e69cf54e8bd2674528d<>res://.godot/imported/armor__0013_run_2.png-2d55c02b68aa4041a90b65e6a9d7b9ea.ctex::
+armor__0014_run_3.png::CompressedTexture2D::1676488903830098629::1473651941::1766604266::1::::<><><>0<>0<>874d56ad66a762c029b2206b2cea07ba<>res://.godot/imported/armor__0014_run_3.png-da043dd3b4aa661a4e20a58855bd7621.ctex::
+armor__0015_run_4.png::CompressedTexture2D::1454792810185512724::1473651951::1766604266::1::::<><><>0<>0<>7e0c8a9b88478b465fb0ee797e9fe165<>res://.godot/imported/armor__0015_run_4.png-6d426f5441f05f3a46f99db36bd68c9b.ctex::
+armor__0016_run_5.png::CompressedTexture2D::3239307098970929027::1473651961::1766604266::1::::<><><>0<>0<>443464a451f9f0b35cd845ed360c2296<>res://.godot/imported/armor__0016_run_5.png-3dfeaf0173b02877ad70e608c6085cf8.ctex::
+armor__0017_run_6.png::CompressedTexture2D::4003243071865519383::1473651971::1766604266::1::::<><><>0<>0<>6727c9b0d41b15d204fb12b699e629ee<>res://.godot/imported/armor__0017_run_6.png-9c0eb208ee3965e3580a91341bef37eb.ctex::
+armor__0018_hurt_1.png::CompressedTexture2D::7241021680236223617::1473651982::1766604266::1::::<><><>0<>0<>791c04c839edd5bb59fa6f0210038965<>res://.godot/imported/armor__0018_hurt_1.png-8f11b35ed622bb756113c285c6719410.ctex::
+armor__0019_hurt_2.png::CompressedTexture2D::437351386511929500::1473651992::1766604266::1::::<><><>0<>0<>942db89f960b171eed58890140c460a3<>res://.godot/imported/armor__0019_hurt_2.png-0c4d29b98f62fa79b0e06a6755351e74.ctex::
+armor__0020_hurt_3.png::CompressedTexture2D::1837299622513783375::1473652003::1766604266::1::::<><><>0<>0<>337e012441547dc3d75b50984e956142<>res://.godot/imported/armor__0020_hurt_3.png-e7064bdc23bf5b14fa4d6cf907d30f8e.ctex::
+armor__0021_hurt_4.png::CompressedTexture2D::5129840671249586505::1473652013::1766604266::1::::<><><>0<>0<>2d72eca29066913765610612f9464f0f<>res://.godot/imported/armor__0021_hurt_4.png-e7b6205e5ab9b9f7f5ba5519f6568415.ctex::
+armor__0022_dead_1.png::CompressedTexture2D::2233860997208955275::1473652024::1766604266::1::::<><><>0<>0<>a051cf0ddee368fa1362353d4db6f1d0<>res://.godot/imported/armor__0022_dead_1.png-f59b6b3cb0c753669d996579d1e10879.ctex::
+armor__0023_dead_2.png::CompressedTexture2D::1912874779110634509::1473652034::1766604266::1::::<><><>0<>0<>4a3aafc5cb7d281a77d4c55b1e4c0377<>res://.godot/imported/armor__0023_dead_2.png-469d92c7379937c1ce515cad2c9526f5.ctex::
+armor__0024_dead_3.png::CompressedTexture2D::4466170692170126916::1473652045::1766604266::1::::<><><>0<>0<>cc71b22736384a6c0e156c7db79024ce<>res://.godot/imported/armor__0024_dead_3.png-6c94a66646c7f4aff942f9541acb4104.ctex::
+armor__0025_dead_4.png::CompressedTexture2D::5598527522044374038::1473652056::1766604266::1::::<><><>0<>0<>fdc4124e42ae1a6137e47e6be21fa9fe<>res://.godot/imported/armor__0025_dead_4.png-6b08452df7d736bc223dcea0a56cc19e.ctex::
+armor__0026_dead_5.png::CompressedTexture2D::6203964882734831417::1473652067::1766604266::1::::<><><>0<>0<>047430795790b26a101c83f591bfb1a5<>res://.godot/imported/armor__0026_dead_5.png-1baf81f374d8d95a0bcf66b8b86b8bdc.ctex::
+armor__0027_jump_1.png::CompressedTexture2D::2502080097398362922::1473652079::1766604266::1::::<><><>0<>0<>77018c530fcac3752a8ad9a8fcd0ceda<>res://.godot/imported/armor__0027_jump_1.png-e242b811c1002e363dc3bff9df5e0138.ctex::
+armor__0028_jump_2.png::CompressedTexture2D::3595215340918476766::1473652090::1766604266::1::::<><><>0<>0<>4351ca87438eef10452e32a8232c395b<>res://.godot/imported/armor__0028_jump_2.png-d750369d0fc15bbe62172488496f8b26.ctex::
+armor__0028_jump_3.png::CompressedTexture2D::242159273818505504::1473652101::1766604266::1::::<><><>0<>0<>53ef7749fec6e970abfbb8c50ecc0aba<>res://.godot/imported/armor__0028_jump_3.png-b3eea376621804e39e250f18456db2b4.ctex::
+armor__0030_jump_4.png::CompressedTexture2D::1302042630836179697::1473652122::1766604266::1::::<><><>0<>0<>5f18501acedb8fa970b99e872eab0eab<>res://.godot/imported/armor__0030_jump_4.png-ffcc29882c80c84159d76788ff3ed6bb.ctex::
+armor__0031_attack_1.png::CompressedTexture2D::4589407252685679077::1473652134::1766604266::1::::<><><>0<>0<>cca6fec9ce466429955a880ae23a3fca<>res://.godot/imported/armor__0031_attack_1.png-33b8f83f468e82ccee7f3cff61add15c.ctex::
+armor__0032_attack_2.png::CompressedTexture2D::3675716682525989204::1473652145::1766604266::1::::<><><>0<>0<>9e2bb34dbaffaa8ab918d621d1edaaaf<>res://.godot/imported/armor__0032_attack_2.png-7775e254c8762f21cf9305ef9fafc20b.ctex::
+armor__0033_attack_3.png::CompressedTexture2D::4601250541766124162::1473652157::1766604266::1::::<><><>0<>0<>bb423b7cdbd7a718bbb572855ae8e823<>res://.godot/imported/armor__0033_attack_3.png-7c3ba23299537c0d8d442f90ce340dc5.ctex::
+armor__0034_attack_4.png::CompressedTexture2D::211533034211341597::1473652169::1766604266::1::::<><><>0<>0<>080d44fa64427b32ed60654ca1289a91<>res://.godot/imported/armor__0034_attack_4.png-0825251f6520ec26d8cf564648f13381.ctex::
+armor__0035_fire_1.png::CompressedTexture2D::9004546366764741254::1473652181::1766604266::1::::<><><>0<>0<>c4cef3f50c0d8019e8c750b96090cc2d<>res://.godot/imported/armor__0035_fire_1.png-c54850438193e7ee28eff2fd6f5658f5.ctex::
+armor__0036_fire_2.png::CompressedTexture2D::8756969569274414317::1473652193::1766604266::1::::<><><>0<>0<>10c4f617c6d48e2a58cdb65b1e34a020<>res://.godot/imported/armor__0036_fire_2.png-f50c88c897580ae02eb3c569340bf7ba.ctex::
+armor__0037_fire_3.png::CompressedTexture2D::1855129402476332693::1473652205::1766604266::1::::<><><>0<>0<>950c5fb2f0a09d40514cd73a4736e38a<>res://.godot/imported/armor__0037_fire_3.png-07fb61ea0db17ab52b41f0bbdc968ae8.ctex::
+armor__0038_fire_4.png::CompressedTexture2D::7068494817473445639::1473652217::1766604266::1::::<><><>0<>0<>31dee41039c0805665f7f5b7aec6f085<>res://.godot/imported/armor__0038_fire_4.png-e6976170e9752f304d7ea11d81c334ff.ctex::
+armor__0039_fire_5.png::CompressedTexture2D::2853547831671558166::1473652232::1766604266::1::::<><><>0<>0<>245ed67d42f71510c9378d1703890d84<>res://.godot/imported/armor__0039_fire_5.png-2e7deebc0b1c4da9bc301c2ec06dd7a4.ctex::
+armor__0040_fire_6.png::CompressedTexture2D::9081669288976551696::1473652244::1766604266::1::::<><><>0<>0<>0deef1b03b67c616135521fd39eeff9c<>res://.godot/imported/armor__0040_fire_6.png-e10bed7265c2a183833f14a79f8c2d1d.ctex::
+armor__0041_fire_7.png::CompressedTexture2D::9166835414974153710::1473652256::1766604266::1::::<><><>0<>0<>7728fe355bbd580b9f4f028641708fa3<>res://.godot/imported/armor__0041_fire_7.png-077430bff58f11d66dc80b557b78e3bf.ctex::
+armor__0042_fire_8.png::CompressedTexture2D::3156113447279954784::1473652268::1766604266::1::::<><><>0<>0<>95876d587ef7fd33d7905a564c290489<>res://.godot/imported/armor__0042_fire_8.png-a1d3e179eb107f18461dbd44e3647f04.ctex::
+armor__0043_fire_9.png::CompressedTexture2D::266368132999651135::1473652281::1766604266::1::::<><><>0<>0<>fdba1f4ce15f83618384c49b0da6a791<>res://.godot/imported/armor__0043_fire_9.png-6c41318dedc58f8f68e0c3137a0b3825.ctex::
+armor__0044_fire_10.png::CompressedTexture2D::3199797371083127168::1473652293::1766604266::1::::<><><>0<>0<>d209c779dc6f5732ec75f291359923aa<>res://.godot/imported/armor__0044_fire_10.png-de9ea1c0d85600ca04ca4bee5edcba6a.ctex::
+armor__0045_æ½«®-0.png::CompressedTexture2D::3253011421145865645::1473652306::1766604266::1::::<><><>0<>0<>4cf5c09cf1da24336a3cb28393b5513a<>res://.godot/imported/armor__0045_æ½«®-0.png-68d76fe5726ab752d4682d5d73630cf1.ctex::
+::res://assets/Brown Cave/::1767635969
+0.png::CompressedTexture2D::6557267698041849867::1744318100::1767635969::1::::<><><>0<>0<>c389fe732b0774eb3d9846c31ae1feec<>res://.godot/imported/0.png-2cbf571aacbe6a0db2541105a9accbf5.ctex::
+1.png::CompressedTexture2D::9060862803864068981::1744318112::1767635969::1::::<><><>0<>0<>0831a1b468138bc0e71e48ceb52df2f8<>res://.godot/imported/1.png-70d9ece09dd502ec36ff9807d4cb551e.ctex::
+2.png::CompressedTexture2D::3526204527245405066::1744318122::1767635969::1::::<><><>0<>0<>a82282318226dc2f3551e8fd402084f2<>res://.godot/imported/2.png-7a4dc28ce64e083e39b6580fec27a80e.ctex::
+3.png::CompressedTexture2D::8726575804387748998::1744318132::1767635969::1::::<><><>0<>0<>fb41596a4b04b200a1c696c76a2bf38e<>res://.godot/imported/3.png-f8eb7dc6cb3c975ba3690384ed868b30.ctex::
+3fx.png::CompressedTexture2D::3129397490213644711::1702090590::1767635969::1::::<><><>0<>0<>49be5d84e74592a081b4674feb96401d<>res://.godot/imported/3fx.png-673024967da8ea8f02d36640fdebe12b.ctex::
+4.png::CompressedTexture2D::5085821413060315732::1744318144::1767635969::1::::<><><>0<>0<>3787be6cb07c56ca8e3a39ac4d0f18a9<>res://.godot/imported/4.png-bbc8c7a5126a95da661f01469d9dd450.ctex::
+5.png::CompressedTexture2D::3610231508327416037::1702090639::1767635969::1::::<><><>0<>0<>086ef9871a8ccb41ed1149774258e962<>res://.godot/imported/5.png-8c54d43da6ab075d7b272426a44ee8e8.ctex::
+6fx.png::CompressedTexture2D::3782502575962539197::1702090659::1767635969::1::::<><><>0<>0<>6edca1303226564b35757d0915d4760d<>res://.godot/imported/6fx.png-328a9b83c40edd2942f7ca252dea3d75.ctex::
+7.png::CompressedTexture2D::1224214871860288118::1702090679::1767635969::1::::<><><>0<>0<>0bf6268446131c6d3aa9100c64b5ffb8<>res://.godot/imported/7.png-9176912e71c278acc18a2d3ca847d705.ctex::
+8fx.png::CompressedTexture2D::5663314408295539323::1702090700::1767635969::1::::<><><>0<>0<>b0353e5cd1f5cb4067fdf5d04530f5af<>res://.godot/imported/8fx.png-10770d26cdae88b70770360e1f63b182.ctex::
+9.png::CompressedTexture2D::665140482839043478::1702090716::1767635969::1::::<><><>0<>0<>56052fd96e8a8cec4b526751d6b9a2ab<>res://.godot/imported/9.png-51244bb7374eca0bb292e52e318be960.ctex::
+BG.png::CompressedTexture2D::3072454677610733375::1744318156::1767635969::1::::<><><>0<>0<>c9c8e18155c2cb70242058bfd72b7900<>res://.godot/imported/BG.png-abbee49934232b27b26d0f3cec60df6e.ctex::
+Preview.png::CompressedTexture2D::7041405853907132202::1744318170::1767635969::1::::<><><>0<>0<>d42bfe08d54ee893008fe7d6397cdfd0<>res://.godot/imported/Preview.png-98ef7318401893478d65599196b63444.ctex::
+::res://assets/Credits scene/::1767661731
+bg_02_h.png::CompressedTexture2D::6128867912853580307::1588606704::1767661731::1::::<><><>0<>0<>72f24796537fcb31cc30183546c1fc53<>res://.godot/imported/bg_02_h.png-346a6e72ce9c6a4372806e4e7aece6a3.ctex::
+::res://assets/dragon/::1767025991
+Dragon Sprite Parts.png::CompressedTexture2D::6402247996751424539::1767017054::1767019329::1::::<><><>0<>0<>7d7ac37cb0ffae4a19d26366cebf1f7f<>res://.godot/imported/Dragon Sprite Parts.png-49d9068b92ccf3a313d77939544a2235.ctex::
+reddragonfly.png::CompressedTexture2D::6683956870795657867::1767025933::1767025991::1::::<><><>0<>0<>ba49c1227723de31119754200c8e633d<>res://.godot/imported/reddragonfly.png-a38b50348397148b0e92f3e4e5e41667.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/::1767629366
+License.txt::TextFile::-1::1492234136::0::1::::<><><>0<>0<><>::
+Patreon.txt::TextFile::-1::1669040728::0::1::::<><><>0<>0<><>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/::1767629366
+._License.txt::TextFile::-1::1492234136::0::1::::<><><>0<>0<><>::
+._Patreon.txt::TextFile::-1::1669040728::0::1::::<><><>0<>0<><>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/::1767629366
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 1/::1767629371
+._1.png::CompressedTexture2D::3656032632481110400::1665778820::1767629371::0::::<><><>0<>0<>3a1ffd41a2e3f5dcfd4a6e9eb87dc286<>::
+._2.png::CompressedTexture2D::5998777936433609446::1665778834::1767629371::0::::<><><>0<>0<>8b6f5f83f9f84b044fb8242450e51b2b<>::
+._3.png::CompressedTexture2D::3356566170487604094::1665778852::1767629371::0::::<><><>0<>0<>4968e8b2a4d56ac4efdc37d290a4235e<>::
+._4.png::CompressedTexture2D::7376543777300485306::1665778864::1767629371::0::::<><><>0<>0<>5b79b4b6565c8b887403a853bf942a0a<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 2/::1767629371
+._1.png::CompressedTexture2D::6292480775562055868::1665778948::1767629371::0::::<><><>0<>0<>e5257852591a40b2341655b178db4a07<>::
+._2.png::CompressedTexture2D::6946247097984935834::1665778960::1767629371::0::::<><><>0<>0<>288880f731d07c6f3148d5783d17085c<>::
+._3.png::CompressedTexture2D::3741174271970671232::1665778972::1767629371::0::::<><><>0<>0<>705d145193a62140e9ee09d080573d70<>::
+._4.png::CompressedTexture2D::1049275233143546516::1665779306::1767629371::0::::<><><>0<>0<>4c0eaacc23b4a816bd4e6ff733b1ce0b<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 3/::1767629371
+._1.png::CompressedTexture2D::1804232473172597637::1665779390::1767629371::0::::<><><>0<>0<>40b45c9eaaf930f86bd7d64fa26ce9d1<>::
+._2.png::CompressedTexture2D::679887247818373118::1665779422::1767629371::0::::<><><>0<>0<>04e73e6592c4685db34c92b331f46a75<>::
+._3.png::CompressedTexture2D::3906657417757363050::1665779434::1767629371::0::::<><><>0<>0<>88d53919c5e27dfa5c851239ec220192<>::
+._4.png::CompressedTexture2D::1376543334181404235::1665779448::1767629371::0::::<><><>0<>0<>2a33b53b324606fca63e583e184675d7<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 4/::1767629371
+._1.png::CompressedTexture2D::1829918225528715219::1665779514::1767629371::0::::<><><>0<>0<>ec142ed4dc42172192866ac7d8cf212b<>::
+._2.png::CompressedTexture2D::3362076048400783340::1665779524::1767629371::0::::<><><>0<>0<>f77e7039e2dd603221aaf739bc8d88d1<>::
+._3.png::CompressedTexture2D::4088879090883189217::1665779532::1767629371::0::::<><><>0<>0<>49e999f94b7933d7e0e093fab344fe7d<>::
+._4.png::CompressedTexture2D::578816531406230541::1665779542::1767629371::0::::<><><>0<>0<>1685c705071e2e7e1554abb8a89b0c5d<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 5/::1767629371
+._1.png::CompressedTexture2D::2435641913672098623::1665779640::1767629371::0::::<><><>0<>0<>d1958e1fb391c05e66c36ae2cb624010<>::
+._2.png::CompressedTexture2D::4776208207232869660::1665779656::1767629371::0::::<><><>0<>0<>849047a41ec23562a67bfbc60bd87330<>::
+._3.png::CompressedTexture2D::2546436359522223653::1665779664::1767629371::0::::<><><>0<>0<>45599d287138307df670057900d7c589<>::
+._4.png::CompressedTexture2D::5675184010873737605::1665779672::1767629371::0::::<><><>0<>0<>b43380c8525982845f99bbfa115ca04b<>::
+._5.png::CompressedTexture2D::501073952282816506::1665779686::1767629371::0::::<><><>0<>0<>b6dbce781ef307cb80bb17ae091499c8<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 6/::1767629371
+._1.png::CompressedTexture2D::1725076773175295212::1665781642::1767629371::0::::<><><>0<>0<>b8a597311dc802c02ea97efe74d51ad9<>::
+._2.png::CompressedTexture2D::7376686708421543539::1665781652::1767629371::0::::<><><>0<>0<>e28735299de485398eb7b6015b6ea67c<>::
+._3.png::CompressedTexture2D::3707225698956302037::1665781660::1767629371::0::::<><><>0<>0<>c2f8e82820438604a94af3730d6f2592<>::
+._4.png::CompressedTexture2D::2923810291705519417::1665781672::1767629371::0::::<><><>0<>0<>e639ca132f0f3488b8d68936835f0b72<>::
+._5.png::CompressedTexture2D::204420951056692099::1665781684::1767629371::0::::<><><>0<>0<>25749bd1cc0d379a34892d71c195b4c9<>::
+._6.png::CompressedTexture2D::2372093681338717466::1665781698::1767629371::0::::<><><>0<>0<>6b10ab0135b44ba9d8ac5ae0d162d13e<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 7/::1767629371
+._1.png::CompressedTexture2D::1658794148611506903::1665781944::1767629371::0::::<><><>0<>0<>c2b9aa6c0a623d9145b3825a552c9493<>::
+._2.png::CompressedTexture2D::6668106836441882194::1665781956::1767629371::0::::<><><>0<>0<>779da5cc98c32c153ce9794159c422e1<>::
+._3.png::CompressedTexture2D::5043840851019382172::1665781966::1767629371::0::::<><><>0<>0<>ca2486f409dd7c103a45fb2572c607a6<>::
+._4.png::CompressedTexture2D::7301780055359647876::1665781976::1767629371::0::::<><><>0<>0<>fa171789ca9a2e668b9cef5ebbeafa29<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/__MACOSX/Clouds/Clouds 8/::1767629371
+._1.png::CompressedTexture2D::254747287769008571::1665782042::1767629371::0::::<><><>0<>0<>ccd32c8309f3a9f234b4ef3fd9f91c29<>::
+._2.png::CompressedTexture2D::975242331921021050::1665782066::1767629371::0::::<><><>0<>0<>cedb6db67274c3a0fde6f081c2e8f909<>::
+._3.png::CompressedTexture2D::6328688792033217285::1665782078::1767629371::0::::<><><>0<>0<>70cde18c08fa0354e75dcfc911da0c5d<>::
+._4.png::CompressedTexture2D::6408348326338777606::1665782086::1767629371::0::::<><><>0<>0<>c7937f504e0de3ee4d129a0c5ff9cfd1<>::
+._5.png::CompressedTexture2D::6745007463145950413::1665782094::1767629371::0::::<><><>0<>0<>eb0c25d6251840cdba145caa884ad7dc<>::
+._6.png::CompressedTexture2D::5559428166911480271::1665782104::1767629371::0::::<><><>0<>0<>eeea1228714bc47accb97f7253abcb8f<>::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/::1767629366
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 1/::1767629371
+1.png::CompressedTexture2D::812897034638520459::1665778820::1767629371::1::::<><><>0<>0<>b63fb902cf3758bbd79de8947b291d3b<>res://.godot/imported/1.png-3c6441eadfe7f2c8950184b49e2929c8.ctex::
+2.png::CompressedTexture2D::6003656030269529098::1665778834::1767629371::1::::<><><>0<>0<>c0f161bba5fa594186d08a15d199b03b<>res://.godot/imported/2.png-fbd27422817149e128bb674db739170a.ctex::
+3.png::CompressedTexture2D::1712623157501873718::1665778852::1767629371::1::::<><><>0<>0<>0adc806b600a7db81ca71a53b9d28b1c<>res://.godot/imported/3.png-7f41e7e769c4bbdb1e63b7674057af45.ctex::
+4.png::CompressedTexture2D::8651247177915048931::1665778864::1767629371::1::::<><><>0<>0<>912368ff16ac1c03189ef69984771790<>res://.godot/imported/4.png-aa7b86e7b9c08c51496233c84c0183a3.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 2/::1767629371
+1.png::CompressedTexture2D::1969799298712868900::1665778948::1767629371::1::::<><><>0<>0<>5501c8c13b207b27cc18ce100e5ae691<>res://.godot/imported/1.png-1988f1712db54ffbad2270bb62a1ff4b.ctex::
+2.png::CompressedTexture2D::512075579140724468::1665778960::1767629371::1::::<><><>0<>0<>c193660cc1412f4e6d63f0f7a347e896<>res://.godot/imported/2.png-5449d8a1b7330cb29dc5baa6b849d1c0.ctex::
+3.png::CompressedTexture2D::8152874898810685542::1665778972::1767629371::1::::<><><>0<>0<>c90c949b25b5e361ddbfb0356e47d418<>res://.godot/imported/3.png-112482fd14033dd02f8df09d1faf0f53.ctex::
+4.png::CompressedTexture2D::1683820964113872467::1665779306::1767629371::1::::<><><>0<>0<>98396d9321b9d06043cd437b0f293e98<>res://.godot/imported/4.png-a06ddfc7b22d9f26f7650083295f15a9.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 3/::1767629371
+1.png::CompressedTexture2D::9209343496165878970::1665779390::1767629371::1::::<><><>0<>0<>25b9055ebebf59186701f260e3f39a85<>res://.godot/imported/1.png-7f30ff6f25079609c1173dfaa1332693.ctex::
+2.png::CompressedTexture2D::2402129232845577961::1665779422::1767629371::1::::<><><>0<>0<>9706da4a4ebb0f838ec0d96b6dc3aeb8<>res://.godot/imported/2.png-e69181d4d4decef79cdf1499260aca11.ctex::
+3.png::CompressedTexture2D::8899453717705028::1665779434::1767629371::1::::<><><>0<>0<>9031e7fbf3729d5c01d9a42b442552e2<>res://.godot/imported/3.png-f52c8475fd5736cfe6e51dec74625875.ctex::
+4.png::CompressedTexture2D::590713373459690351::1665779448::1767629371::1::::<><><>0<>0<>4edca2f5c236fde070c5eee23b7082e8<>res://.godot/imported/4.png-24a13e0e1cb751f663ab09e4bb40a18d.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 4/::1767629371
+1.png::CompressedTexture2D::223259209731856816::1665779514::1767629371::1::::<><><>0<>0<>c469c7308655ca874c8982e8062317a8<>res://.godot/imported/1.png-57670cc7dc55d4854f96453439e364ed.ctex::
+2.png::CompressedTexture2D::1871802067899586868::1665779524::1767629371::1::::<><><>0<>0<>a240e0bc1ad739aefdaf6988f251a742<>res://.godot/imported/2.png-c2c478127661a89cd368fa664acda961.ctex::
+3.png::CompressedTexture2D::8560205140699457634::1665779532::1767629371::1::::<><><>0<>0<>365b21a2294cb6f5fd9b4d611b6420c9<>res://.godot/imported/3.png-5a50196039143ffdc1cdfa7c0c28963a.ctex::
+4.png::CompressedTexture2D::1832213047929224456::1665779542::1767629371::1::::<><><>0<>0<>2fbfb7b3877d69fc2fb2f8e052c09f69<>res://.godot/imported/4.png-c80d1eb517997413b4fb56586baa9964.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 5/::1767629371
+1.png::CompressedTexture2D::1010040405586339069::1665779640::1767629370::1::::<><><>0<>0<>e890350270a8190e86be5c375dc4c90d<>res://.godot/imported/1.png-f0a595541446d2104e7ea781ecda42c7.ctex::
+2.png::CompressedTexture2D::8495443161248427205::1665779656::1767629371::1::::<><><>0<>0<>69660888fc6e80cc67aac0bf7c82c05d<>res://.godot/imported/2.png-b8813072a2a999e9a180aadef02745e7.ctex::
+3.png::CompressedTexture2D::6469178464253021584::1665779664::1767629371::1::::<><><>0<>0<>3c6fc97b8831ee09015ee9da8168fe1d<>res://.godot/imported/3.png-0b939d4af1e153ca574cfd01914b41e3.ctex::
+4.png::CompressedTexture2D::5950669558238410589::1665779672::1767629371::1::::<><><>0<>0<>e181b0ea89cdda25158d7da1e7490052<>res://.godot/imported/4.png-83ee54597c29625b785311437145ba13.ctex::
+5.png::CompressedTexture2D::224511695880363168::1665779686::1767629371::1::::<><><>0<>0<>00f5caacacfc65ca5f0ab69a46064fb6<>res://.godot/imported/5.png-30fe382de0d6c519728ca16d3578c816.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 6/::1767629371
+1.png::CompressedTexture2D::6380027286253499430::1665781642::1767629371::1::::<><><>0<>0<>dff3d4596fa2b40c48f5f5f20829b5e6<>res://.godot/imported/1.png-6677d00519e91f05a1f6e70e8091b959.ctex::
+2.png::CompressedTexture2D::4137110935061119605::1665781652::1767629371::1::::<><><>0<>0<>4ad1abb54effb3c7f7a0fce12de68619<>res://.godot/imported/2.png-b070820c4b89d33057a6be1f63b532e7.ctex::
+3.png::CompressedTexture2D::2977632234654746778::1665781660::1767629371::1::::<><><>0<>0<>3ebfa45e87f184aa28f2b7b9a17930f3<>res://.godot/imported/3.png-a9f476b45d985eb79a421fb2982221c5.ctex::
+4.png::CompressedTexture2D::7575793883680116141::1665781672::1767629371::1::::<><><>0<>0<>0d66eec244078d311f78c78461335858<>res://.godot/imported/4.png-4b1fcbd67ce23e43ccd79810cffde6bd.ctex::
+5.png::CompressedTexture2D::2790347918974981720::1665781684::1767629371::1::::<><><>0<>0<>25d1e67a24d717987f7f202c701e96bc<>res://.godot/imported/5.png-60e835f2bd68d3e7f076183cbca87969.ctex::
+6.png::CompressedTexture2D::3805203726118377281::1665781698::1767629371::1::::<><><>0<>0<>875b1b2d633980dc21ab6ff5b76d71a0<>res://.godot/imported/6.png-493382a0bc71e46d446c7774add2d92a.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 7/::1767629371
+1.png::CompressedTexture2D::7017634373044731523::1665781944::1767629371::1::::<><><>0<>0<>61036b4c7e8d4d62ff19a5a456fe09f1<>res://.godot/imported/1.png-a2a3b91bb382b87765db0a9c5540cc9f.ctex::
+2.png::CompressedTexture2D::6805565825108569145::1665781956::1767629371::1::::<><><>0<>0<>7616be4d902d9868e7f364b4d088f8f6<>res://.godot/imported/2.png-dd9417d9cf120eabb04f1b7d34cbe5da.ctex::
+3.png::CompressedTexture2D::8070869633567179370::1665781966::1767629371::1::::<><><>0<>0<>b65c53e2212c52e2db91f3c686a8fb22<>res://.godot/imported/3.png-23a5f4b65bb15516a393facb462675d5.ctex::
+4.png::CompressedTexture2D::6845116843889615379::1665781976::1767629371::1::::<><><>0<>0<>0459b91ab272a78ecbb3fa637f09c18e<>res://.godot/imported/4.png-7928d8b15d813dc6cda2462e5213a8e8.ctex::
+::res://assets/free-sky-with-clouds-background-pixel-art-set/Clouds/Clouds 8/::1767629371
+1.png::CompressedTexture2D::2932655633099817308::1665782042::1767629371::1::::<><><>0<>0<>73422f0d937d4cea5f9e6ec186807ce0<>res://.godot/imported/1.png-1f7d0e907408352fbcfcd63c96905ece.ctex::
+2.png::CompressedTexture2D::3282920357283867268::1665782066::1767629371::1::::<><><>0<>0<>b163fa3d7ac8aaf282d750fecc792eab<>res://.godot/imported/2.png-1e879cc5d14bc207c53f349248348a35.ctex::
+3.png::CompressedTexture2D::7692600006444250794::1665782078::1767629371::1::::<><><>0<>0<>2908ae27e48da2cfd09b419a73de5717<>res://.godot/imported/3.png-56a74d48d14c5496054e263f7a97c3d8.ctex::
+4.png::CompressedTexture2D::5896356014852710187::1665782086::1767629371::1::::<><><>0<>0<>c4e1d027664f3419cf6d9631c5fbfcec<>res://.godot/imported/4.png-74da702cd2632e5824cdd67d0bdd6edc.ctex::
+5.png::CompressedTexture2D::6379284778858527558::1665782094::1767629371::1::::<><><>0<>0<>9cce000d6e02d912bbf4a19bf6535e0f<>res://.godot/imported/5.png-ea965a4e4da65e312b67dc940df2428a.ctex::
+6.png::CompressedTexture2D::787054758985496488::1665782104::1767629371::1::::<><><>0<>0<>d440f70c87cb35b922ed8ecfdbb2ba59<>res://.godot/imported/6.png-2181aa784192d781516909770ea909b4.ctex::
+::res://assets/golem/::1766927241
+golem-atk.png::CompressedTexture2D::7677446610240207094::1766927231::1766927241::1::::<><><>0<>0<>67cb952cdbeef39590e7c88effe809ca<>res://.godot/imported/golem-atk.png-21b0027fac97655d9a182dc7b9fe2f60.ctex::
+golem-die.png::CompressedTexture2D::8530503173100131084::1766927235::1766927241::1::::<><><>0<>0<>d74e5d3e195fb5947fd02d0e28fdb4b4<>res://.godot/imported/golem-die.png-65dcd43ce08c5eb78e522c5185fe4704.ctex::
+golem-walk.png::CompressedTexture2D::3125785022144041943::1766927226::1766927241::1::::<><><>0<>0<>2dc2d842a340281d2792cdc4a164bdc9<>res://.godot/imported/golem-walk.png-ca71985ffdb0744918cdbfd581230199.ctex::
+::res://assets/Parallax Cave/::1767634798
+1.png::CompressedTexture2D::8454096092234974336::1702090542::1767634798::1::::<><><>0<>0<>ef4dd059e000e962466cb3ffe792c474<>res://.godot/imported/1.png-29e948c072890c6fa80dbbd42fd59799.ctex::
+2.png::CompressedTexture2D::3139630762770389892::1702092012::1767634798::1::::<><><>0<>0<>69d0bdd8a14374b142712bfd0ac1fd25<>res://.godot/imported/2.png-f4a7c95959209a89239807e32a82f94b.ctex::
+3fx.png::CompressedTexture2D::8819859514348825880::1702090590::1767634798::1::::<><><>0<>0<>cefaceaf216dafab998bd2caa488f58f<>res://.godot/imported/3fx.png-415b5f718fec7cdcea6c97146556c731.ctex::
+4.png::CompressedTexture2D::1763204343765080395::1702090627::1767634798::1::::<><><>0<>0<>fa59b7e803e743c8ceb622008a9ed4c0<>res://.godot/imported/4.png-19daa76b84b5cc086924b8309160b568.ctex::
+5.png::CompressedTexture2D::6380973150169349419::1702090639::1767634798::1::::<><><>0<>0<>e453ee6e3b11cae4ef15e768ddad7ff2<>res://.godot/imported/5.png-007c749031cb4c7d9a418ff2eefe6aa9.ctex::
+6fx.png::CompressedTexture2D::6844931047981505390::1702090659::1767634798::1::::<><><>0<>0<>762c32624ddc48788cb6ff427ae387ab<>res://.godot/imported/6fx.png-87bba19a93cc60ec8c9eff5923d7cf8a.ctex::
+7.png::CompressedTexture2D::8192582761945574110::1702090679::1767634798::1::::<><><>0<>0<>141c4e97cbfcf7ec8030ced070415310<>res://.godot/imported/7.png-3f6d99bf82f231561b6e1b0dcac081f1.ctex::
+8fx.png::CompressedTexture2D::6730530326113824369::1702090700::1767634798::1::::<><><>0<>0<>4b0ba0ea36f7966e78274c8348cbe276<>res://.godot/imported/8fx.png-294664d3f0f49cdfddcb5501be0bfc7a.ctex::
+9.png::CompressedTexture2D::1283320629517949488::1702090716::1767634798::1::::<><><>0<>0<>40fb1d0d7d66a97c6d91d0431dff4df5<>res://.godot/imported/9.png-5ed0985930f19727c21e38c842486544.ctex::
+::res://assets/spell animations/::1767022089
+fireball.png::CompressedTexture2D::5917685691090425680::1767022080::1767022089::1::::<><><>0<>0<>15b4bd23250335d1c4c40b38dd09e054<>res://.godot/imported/fireball.png-9fbb0eb4b87e8e2ed77188c5f6e2c254.ctex::
+::res://assets/texturas/::1766927694
+floortileset.png::CompressedTexture2D::7876979021198956845::1766773364::1766773367::1::::<><><>0<>0<>0e1e42153dfa6b2d8a276f5591a76fb5<>res://.godot/imported/floortileset.png-46b2ff5693e18c5a7f761c4714f74a34.ctex::
+imgbin-asteroids-sprite-opengameart-org-2d-computer-graphics-asteroid-round-stone-lot-Xxv7FGRRFbDZW8vHCkedtmnE3.jpg::CompressedTexture2D::186785669734409982::1766926783::1766926788::1::::<><><>0<>0<>37fd01f99bedd3e002ef11dd7af7a83c<>res://.godot/imported/imgbin-asteroids-sprite-opengameart-org-2d-computer-graphics-asteroid-round-stone-lot-Xxv7FGRRFbDZW8vHCkedtmnE3.jpg-0b0266bd34c0c0fc388accd55752ed17.ctex::
+rock_round.png::CompressedTexture2D::7918329329400422040::1766927669::1766927694::1::::<><><>0<>0<>35d536a2edae6f0a86ae3c0ad8e6f10f<>res://.godot/imported/rock_round.png-eb78926d4238ad36e831ebd4522df504.ctex::
+texturelabsorg-textures-water_148.jpg::CompressedTexture2D::8588917418116011573::1766772584::1766772591::1::::<><><>0<>0<>ec6700a549af0c4009364aac381e41a5<>res://.godot/imported/texturelabsorg-textures-water_148.jpg-998be399f81ef530eaa4542d437b0555.ctex::
+Texturelabs_Stone_138M.jpg::CompressedTexture2D::8977138649569814685::1766773202::1766773249::1::::<><><>0<>0<>12cdb18f6c864e9a7dc90ba1297e178f<>res://.godot/imported/Texturelabs_Stone_138M.jpg-3eaba301f0b2a2effae97f805d065487.ctex::
+tileset_plains_070419_zp.png::CompressedTexture2D::1807241870471535807::1766773359::1766773367::1::::<><><>0<>0<>c9aebda1743b1a4da9c04b6722bbea9e<>res://.godot/imported/tileset_plains_070419_zp.png-ab992a31906cf0a06cc5d748219b3110.ctex::
+::res://assets/texturas/hjm-random_asteroids-v2/::1766926547
+hjm-random_asteroids_v2-01.png::CompressedTexture2D::2078170001130708556::1766926474::1766926546::1::::<><><>0<>0<>efef352f58dde5d12152fd73bb65278e<>res://.godot/imported/hjm-random_asteroids_v2-01.png-1faca86213c900b308841fd63ad949fa.ctex::
+hjm-random_asteroids_v2-02.png::CompressedTexture2D::7045809315912433871::1766926474::1766926546::1::::<><><>0<>0<>7ec16f79e6e9fa4121db2e5afa8a5217<>res://.godot/imported/hjm-random_asteroids_v2-02.png-9bccc27138ddea32d4be6c45392e38ad.ctex::
+hjm-random_asteroids_v2-03.png::CompressedTexture2D::2543745235258829887::1766926474::1766926546::1::::<><><>0<>0<>d30609702951ba57a19309dc001b1d67<>res://.godot/imported/hjm-random_asteroids_v2-03.png-afcfbc1567074e33b527dda99d7ee453.ctex::
+hjm-random_asteroids_v2-04.png::CompressedTexture2D::7590589350513308059::1766926474::1766926546::1::::<><><>0<>0<>82689ddb408031358ec970ff1182ad17<>res://.godot/imported/hjm-random_asteroids_v2-04.png-c257de60fca41bc0857e98d2e527e5d6.ctex::
+hjm-random_asteroids_v2-05.png::CompressedTexture2D::7950641203617401013::1766926474::1766926546::1::::<><><>0<>0<>62ec53ab0f4b48cca92fa0b35e363fbd<>res://.godot/imported/hjm-random_asteroids_v2-05.png-082bcd3ac7cc2a4e02170e55a35d442c.ctex::
+hjm-random_asteroids_v2-06.png::CompressedTexture2D::2165993893210754434::1766926474::1766926546::1::::<><><>0<>0<>a1c7e7872f2c2e3e25d455f5a806aeb2<>res://.godot/imported/hjm-random_asteroids_v2-06.png-bbd35e7ccbd829d6e55bf79e8788f444.ctex::
+hjm-random_asteroids_v2-07.png::CompressedTexture2D::670719558820615171::1766926474::1766926546::1::::<><><>0<>0<>c85cc6687f04d1d987d013f2f6ada14b<>res://.godot/imported/hjm-random_asteroids_v2-07.png-a32d4a8bb4d1508fa491263d714289af.ctex::
+hjm-random_asteroids_v2-08.png::CompressedTexture2D::3589511795070786220::1766926474::1766926546::1::::<><><>0<>0<>cdb57de8d25b9de58c6ebb0b5b9a389a<>res://.godot/imported/hjm-random_asteroids_v2-08.png-a220aa9ad4a56da33abbfb96dfada7b6.ctex::
+hjm-random_asteroids_v2-09.png::CompressedTexture2D::5374723370286459679::1766926474::1766926546::1::::<><><>0<>0<>1e99f4b45fc9e427447de7b2203fcc60<>res://.godot/imported/hjm-random_asteroids_v2-09.png-4e01f9d5760a20f814c62be6ad2fc24a.ctex::
+hjm-random_asteroids_v2-10.png::CompressedTexture2D::2903286884719713328::1766926474::1766926547::1::::<><><>0<>0<>0af18080b196c6072ee839ffcecee394<>res://.godot/imported/hjm-random_asteroids_v2-10.png-1b7ec0a4257be7f9735c6f8f9e6e05c2.ctex::
+hjm-random_asteroids_v2-11.png::CompressedTexture2D::2290399214851228360::1766926474::1766926547::1::::<><><>0<>0<>12266549e51386f231b34fd0dc46182d<>res://.godot/imported/hjm-random_asteroids_v2-11.png-466d7306c4a1a18ecd45d31640f0291e.ctex::
+hjm-random_asteroids_v2-12.png::CompressedTexture2D::5184336832075957234::1766926475::1766926547::1::::<><><>0<>0<>9f8183805868ebeb972d90d5e4d6e54b<>res://.godot/imported/hjm-random_asteroids_v2-12.png-21b928252d8cadd48516b2b97675a99b.ctex::
+readme.txt::TextFile::-1::1766926475::0::1::::<><><>0<>0<><>::

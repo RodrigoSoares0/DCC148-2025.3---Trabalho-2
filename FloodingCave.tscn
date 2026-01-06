@@ -1,0 +1,85 @@
+[gd_scene load_steps=10 format=3 uid="uid://by8t18snwufva"]
+
+[ext_resource type="Texture2D" uid="uid://dsphyy7486qxk" path="res://assets/Parallax Cave/1.png" id="1_7lxhk"]
+[ext_resource type="Texture2D" uid="uid://bky4i3rl7a245" path="res://assets/Parallax Cave/2.png" id="2_mh8sh"]
+[ext_resource type="Texture2D" uid="uid://dxwn2ebatl8vc" path="res://assets/Parallax Cave/3fx.png" id="3_ycpm4"]
+[ext_resource type="Texture2D" uid="uid://0edyn6xvlny6" path="res://assets/Parallax Cave/4.png" id="4_uejbw"]
+[ext_resource type="Texture2D" uid="uid://cw58xwam8m6yp" path="res://assets/Parallax Cave/5.png" id="5_on3gj"]
+[ext_resource type="Texture2D" uid="uid://c4r0aqsgbd7w1" path="res://assets/Parallax Cave/6fx.png" id="6_obqnw"]
+[ext_resource type="Texture2D" uid="uid://doysv2fjxlsdi" path="res://assets/Parallax Cave/7.png" id="7_nitco"]
+[ext_resource type="Texture2D" uid="uid://c25k3650nsaov" path="res://assets/Parallax Cave/8fx.png" id="8_m0iln"]
+[ext_resource type="Texture2D" uid="uid://sjwdrna8s5rw" path="res://assets/Parallax Cave/9.png" id="9_gyiew"]
+
+[node name="FloodingCave" type="Parallax2D"]
+
+[node name="Layer1" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0, 0)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer1"]
+texture = ExtResource("1_7lxhk")
+
+[node name="Layer2" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer2"]
+texture = ExtResource("2_mh8sh")
+
+[node name="Layer3" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer3"]
+texture = ExtResource("3_ycpm4")
+
+[node name="Layer4" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.3, 0.3)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer4"]
+texture = ExtResource("4_uejbw")
+
+[node name="Layer5" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer5"]
+texture = ExtResource("5_on3gj")
+
+[node name="Layer6" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer6"]
+texture = ExtResource("6_obqnw")
+
+[node name="Layer7" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer7"]
+texture = ExtResource("7_nitco")
+
+[node name="Layer8" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer8"]
+texture = ExtResource("8_m0iln")
+
+[node name="Layer9" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(576, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Layer9"]
+texture = ExtResource("9_gyiew")

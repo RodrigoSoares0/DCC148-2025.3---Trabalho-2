@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://badxmwrjcq6kv"]
+
+[ext_resource type="Script" uid="uid://ciq8m13ij4ynu" path="res://Hud.gd" id="1_d4yu0"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_d4yu0")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "VIDAS: 3"

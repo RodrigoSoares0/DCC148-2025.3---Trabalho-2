@@ -1,0 +1,72 @@
+[gd_scene load_steps=11 format=3 uid="uid://5o0lmrrftdw4"]
+
+[ext_resource type="Script" uid="uid://b030hk5w2eb4u" path="res://Fireball.gd" id="1_e3tp1"]
+[ext_resource type="Texture2D" uid="uid://cqktoicpo6g1m" path="res://assets/spell animations/fireball.png" id="1_yn1k2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3tp1"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(0, 1536, 500, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llehy"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(500, 1536, 500, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqswd"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(0, 1920, 500, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ifppd"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(500, 1920, 500, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4wbu"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(0, 2304, 500, 384)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cjry0"]
+atlas = ExtResource("1_yn1k2")
+region = Rect2(500, 2304, 500, 384)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mo2b2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3tp1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_llehy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqswd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ifppd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4wbu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cjry0")
+}],
+"loop": true,
+"name": &"move",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qtdd0"]
+radius = 57.558666
+
+[node name="Fireball" type="Area2D"]
+script = ExtResource("1_e3tp1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_mo2b2")
+animation = &"move"
+frame_progress = 0.8988557
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(40, 2)
+scale = Vector2(0.9, 0.9)
+shape = SubResource("CircleShape2D_qtdd0")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

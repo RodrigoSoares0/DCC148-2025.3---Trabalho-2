@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://dchoj2n8xst04"]
+
+[ext_resource type="Script" uid="uid://b51m5vn6oohu" path="res://Credits.gd" id="1_ynf4x"]
+[ext_resource type="Texture2D" uid="uid://ctk4takkup060" path="res://assets/Credits scene/bg_02_h.png" id="2_4qwwl"]
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ynf4x")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(574.75, 326.5)
+scale = Vector2(0.8615904, 0.8706667)
+texture = ExtResource("2_4qwwl")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 8.0
+offset_right = 1132.0
+offset_bottom = 646.0
+text = "Rodrigo da Silva Soares
+
+Assets:
+http://opengameart.org/users/varkalandar
+
+https://imgbin.com/png/NrHPk9MT/stone-ball-rounded-stone-texture-with-moss-png
+
+https://opengameart.org/content/dragon-animated-sprite
+
+https://opengameart.org/content/red-dragon
+
+https://slashdashgamesstudio.itch.io/cave-background-assets
+
+https://free-game-assets.itch.io/free-sky-with-clouds-background-pixel-art-set
+
+https://opengameart.org/content/space-star-background"
+
+[node name="voltar" type="Button" parent="."]
+layout_mode = 0
+offset_left = 556.0
+offset_top = 608.0
+offset_right = 626.0
+offset_bottom = 639.0
+text = "VOLTAR"
+
+[connection signal="pressed" from="voltar" to="." method="_on_voltar_pressed"]
